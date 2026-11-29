@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-02-media",
+  "division": "media",
+  "publish_at": "2026-12-02T10:45:00-05:00",
+  "keyword": "MEDIA",
+  "title": "Fix your Instagram bio in 5 lines.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Instagram profile",
+      "title": "Fix your Instagram bio in 5 lines.",
+      "body": "A quick check for small businesses. Comment MEDIA for the brand checklist.",
+      "scene": "media-full.webp"
+    },
+    {
+      "type": "point",
+      "label": "Line 1 · Name",
+      "title": "Put what you do in the name.",
+      "body": "The name field shows up in search. Add your trade or town after the business name.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "Line 2 · What",
+      "title": "Say what you do, plainly.",
+      "body": "Use the words a customer would type. Save the slogan for somewhere else.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "Line 3 · Who",
+      "title": "Say who it's for.",
+      "body": "Homeowners, new parents, busy teams. Naming someone makes the rest clearer.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "Line 4 · Where",
+      "title": "Tell people where you are.",
+      "body": "Your town, the area you serve, or your hours if people walk in.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "Line 5 · Next step",
+      "title": "Give one clear next step.",
+      "body": "Book, call or message. One action, not four.",
+      "you": "One ask gets answered. Four get ignored.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "table",
+      "label": "The check",
+      "title": "The 5-line bio",
+      "rows": [
+        [
+          "Name",
+          "Business + trade or town"
+        ],
+        [
+          "What",
+          "What you do, plainly"
+        ],
+        [
+          "Who",
+          "Who it's for"
+        ],
+        [
+          "Where",
+          "Town, area or hours"
+        ],
+        [
+          "Next",
+          "One action to take"
+        ]
+      ],
+      "scene": "media-full.webp"
+    },
+    {
+      "type": "cta",
+      "label": "Free checklist",
+      "title": "Then check the rest of your brand.",
+      "body": "Comment MEDIA and we'll DM you our 10-point brand checklist.",
+      "keyword": "MEDIA",
+      "scene": "arch-studio.webp"
+    }
+  ],
+  "caption": "Your Instagram bio is often the first thing a new customer reads. Comment MEDIA and we'll DM you our 10-point brand checklist.\n\nFix your bio in 5 lines:\n\n1. Name: your business name plus your trade or town\n2. What: what you do, in a customer's words\n3. Who: who it's for\n4. Where: your town, service area or hours\n5. Next step: one clear action, like book or message\n\nThe name field shows up in Instagram search, so put the words people actually search for there.\n\nSave this and check your profile today.\n\n#ForgeGate #instagramtips"
+}

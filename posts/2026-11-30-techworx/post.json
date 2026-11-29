@@ -1,0 +1,77 @@
+{
+  "id": "2026-11-30-techworx",
+  "division": "techworx",
+  "publish_at": "2026-11-30T10:45:00-05:00",
+  "keyword": "TECH",
+  "title": "Before AI does the job, write it down.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "AI employees",
+      "title": "Before AI does the job, write it down.",
+      "body": "5 parts of a one-page job sheet. Comment TECH for the template."
+    },
+    {
+      "type": "point",
+      "label": "01 · The trigger",
+      "title": "Name what starts the job.",
+      "body": "A new email, a form, a booking. If you can't name the trigger, AI can't either."
+    },
+    {
+      "type": "point",
+      "label": "02 · The inputs",
+      "title": "List what it needs to read.",
+      "body": "The inbox, the price list, the calendar. Whatever a new hire would ask for on day one."
+    },
+    {
+      "type": "point",
+      "label": "03 · The steps",
+      "title": "Write the steps in order.",
+      "body": "Plain sentences, one action each. The way you'd explain it to someone new."
+    },
+    {
+      "type": "point",
+      "label": "04 · The exceptions",
+      "title": "Say when to ask a person.",
+      "body": "Refunds, upset customers, anything unusual. Write down where AI stops and you step in."
+    },
+    {
+      "type": "point",
+      "label": "05 · The finish",
+      "title": "Define what done looks like.",
+      "body": "A reply sent, a row added, a call booked. One clear result you can check.",
+      "you": "If you can't check it, you can't trust it."
+    },
+    {
+      "type": "table",
+      "label": "Example",
+      "title": "One job, one page",
+      "rows": [
+        [
+          "Trigger",
+          "New enquiry form"
+        ],
+        [
+          "Steps",
+          "Check calendar, offer two times"
+        ],
+        [
+          "Ask a person",
+          "Custom quotes"
+        ],
+        [
+          "Done",
+          "Call booked"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Free template",
+      "title": "Start with one page.",
+      "body": "Comment TECH and we'll DM you the one-page AI employee template.",
+      "keyword": "TECH"
+    }
+  ],
+  "caption": "Before AI does a job for you, write the job down. Comment TECH and we'll DM you the one-page AI employee template.\n\nThe 5 parts of a one-page job sheet:\n\n1. The trigger: what starts the job\n2. The inputs: what it needs to read\n3. The steps: in order, one action each\n4. The exceptions: when to stop and ask a person\n5. The finish: what done looks like\n\nIf a new hire couldn't follow the page, an AI agent can't either. Write it once and you have a process you can automate, delegate or check.\n\nSave this for the next job you hand off.\n\n#ForgeGate #businessautomation #aiagents"
+}

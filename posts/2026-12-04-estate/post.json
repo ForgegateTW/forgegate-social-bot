@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-04-estate",
+  "division": "estate",
+  "publish_at": "2026-12-04T10:45:00-05:00",
+  "keyword": "ESTATE",
+  "title": "Close out the year with your vendors.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Trades & vendors",
+      "title": "Close out the year with your vendors.",
+      "body": "Comment ESTATE for the property file checklist.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "01 · Invoices",
+      "title": "Collect every open invoice.",
+      "body": "Ask each vendor for anything not yet billed, so December work doesn't surprise you in spring.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "02 · Match",
+      "title": "Match each bill to a job.",
+      "body": "Every invoice should point to a job in the property file, with a date and a photo.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "03 · Open work",
+      "title": "List the unfinished jobs.",
+      "body": "Approved quotes not started, repairs half done. Agree a date for each one.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "04 · Paperwork",
+      "title": "Refresh vendor paperwork.",
+      "body": "A current insurance certificate, tax form and contact details for every vendor you used.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "05 · Renewals",
+      "title": "Check what renews in January.",
+      "body": "Snow, landscaping, cleaning. Decide now to keep, change or rebid.",
+      "you": "Decide before the contract decides for you.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "table",
+      "label": "The vendor file",
+      "title": "One line per vendor",
+      "rows": [
+        [
+          "Who",
+          "Name, trade, contact"
+        ],
+        [
+          "Paper",
+          "Insurance, tax form, invoices"
+        ],
+        [
+          "Next",
+          "Open work, renewal date"
+        ]
+      ],
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "cta",
+      "label": "Free checklist",
+      "title": "Start January with a clean file.",
+      "body": "Comment ESTATE and we'll DM you the checklist we use to set up every property file.",
+      "keyword": "ESTATE",
+      "scene": "gateway.webp"
+    }
+  ],
+  "caption": "5 jobs to close out the year with your vendors. Comment ESTATE and we'll DM you the checklist we use to set up every property file.\n\n1. Collect every open invoice\n2. Match each bill to a job in the property file\n3. List the unfinished jobs and agree a date for each\n4. Refresh vendor paperwork: insurance certificate, tax form, contact details\n5. Check which service contracts renew in January\n\nDo it now and January starts with a clean file instead of a pile of questions.\n\nSave this for your year-end review.\n\n#ForgeGate #propertymanagement"
+}
