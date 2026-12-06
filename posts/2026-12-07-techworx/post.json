@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-07-techworx",
+  "division": "techworx",
+  "publish_at": "2026-12-07T10:45:00-05:00",
+  "keyword": "TECH",
+  "title": "Test your AI employee before you trust it.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "AI employees",
+      "title": "Test your AI employee before you trust it.",
+      "body": "A 5-step trial week. Comment TECH for the template."
+    },
+    {
+      "type": "point",
+      "label": "01 · Shadow",
+      "title": "Run it next to a person.",
+      "body": "For one week the AI does the job and a person does it too. Nothing the AI makes goes out yet."
+    },
+    {
+      "type": "point",
+      "label": "02 · Compare",
+      "title": "Check its work against yours.",
+      "body": "Put every output side by side. Note what it got right, what it got wrong and what it skipped."
+    },
+    {
+      "type": "point",
+      "label": "03 · Edge cases",
+      "title": "Give it the awkward ones.",
+      "body": "The angry email, the missing invoice, the odd request. Watch whether it stops and asks."
+    },
+    {
+      "type": "point",
+      "label": "04 · Limits",
+      "title": "Write down what it can't do.",
+      "body": "No refunds, no promises, nothing sent without review. Put the limits on the job sheet.",
+      "you": "Limits first. Freedom later."
+    },
+    {
+      "type": "point",
+      "label": "05 · Hand over",
+      "title": "Let go one step at a time.",
+      "body": "When a step is right every time, let it run alone. Keep checking the rest."
+    },
+    {
+      "type": "table",
+      "label": "Example",
+      "title": "A trial week for inbox replies",
+      "rows": [
+        [
+          "Job",
+          "Draft replies to new enquiries"
+        ],
+        [
+          "Shadow",
+          "AI drafts, a person sends"
+        ],
+        [
+          "Check",
+          "Every draft, every day"
+        ],
+        [
+          "Limit",
+          "No prices, no dates"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Free template",
+      "title": "Write the job down first.",
+      "body": "Comment TECH and we'll DM you the one-page AI employee template.",
+      "keyword": "TECH"
+    }
+  ],
+  "caption": "Don't hand a job to AI on day one. Test it for a week first. Comment TECH and we'll DM you the one-page AI employee template.\n\nA 5-step trial week for an AI agent:\n\n1. Shadow: run it next to a person, nothing goes out yet\n2. Compare: check every output against the person's\n3. Edge cases: give it the awkward ones and see if it stops to ask\n4. Limits: write down what it must never do\n5. Hand over: let it run alone one step at a time\n\nWe think an AI employee should earn trust the same way a new hire does.\n\nSave this for your next AI rollout.\n\n#ForgeGate #aiagents"
+}

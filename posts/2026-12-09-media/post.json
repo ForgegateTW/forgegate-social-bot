@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-09-media",
+  "division": "media",
+  "publish_at": "2026-12-09T10:45:00-05:00",
+  "keyword": "MEDIA",
+  "title": "Get a month of posts from one shoot.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Brand photo",
+      "title": "Get a month of posts from one shoot.",
+      "body": "Plan these 6 shots. Comment MEDIA for the brand checklist.",
+      "scene": "media-full.webp"
+    },
+    {
+      "type": "point",
+      "label": "01 · People",
+      "title": "Your team at work.",
+      "body": "Hands on the job, faces mid-conversation. People stop scrolling for people.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "02 · Details",
+      "title": "The small things, up close.",
+      "body": "Tools, materials, packaging, the sign on the door. Close-ups fill the gaps between bigger posts.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "03 · Place",
+      "title": "Your space, wide and empty.",
+      "body": "The shop, office or site before anyone arrives. Good for covers and announcements.",
+      "scene": "media-full.webp"
+    },
+    {
+      "type": "point",
+      "label": "04 · Process",
+      "title": "One job, start to finish.",
+      "body": "Shoot the same job in stages. That's a carousel already planned.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "05 · Portraits",
+      "title": "One clean portrait each.",
+      "body": "Plain background, good light. Use it for your bio, your website and every meet-the-team post.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "06 · Vertical",
+      "title": "Shoot everything twice.",
+      "body": "Once wide, once tall. Stories and Reels need the vertical version.",
+      "you": "Two frames now saves a reshoot later.",
+      "scene": "media-full.webp"
+    },
+    {
+      "type": "table",
+      "label": "The shot list",
+      "title": "Plan it before the day",
+      "rows": [
+        [
+          "People",
+          "Team at work, mid-task"
+        ],
+        [
+          "Details",
+          "Tools, product, signage"
+        ],
+        [
+          "Place",
+          "Wide, empty, clean"
+        ],
+        [
+          "Process",
+          "One job in stages"
+        ],
+        [
+          "Portraits",
+          "One each, plain background"
+        ]
+      ],
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "cta",
+      "label": "Free checklist",
+      "title": "Then check the rest of your brand.",
+      "body": "Comment MEDIA and we'll DM you our 10-point brand checklist.",
+      "keyword": "MEDIA",
+      "scene": "arch-studio.webp"
+    }
+  ],
+  "caption": "One well-planned photo shoot can fill a month of posts. Comment MEDIA and we'll DM you our 10-point brand checklist.\n\nThe brand photo shot list:\n\n1. People: your team at work, mid-task\n2. Details: tools, product and signage up close\n3. Place: your space, wide and empty\n4. Process: one job shot in stages\n5. Portraits: one clean portrait each\n6. Vertical: shoot everything twice, wide and tall\n\nWrite the list before the day, so nobody is guessing on set and you aren't posting the same photo three times.\n\nSave this for your next brand photo shoot.\n\n#ForgeGate #brandphotography"
+}

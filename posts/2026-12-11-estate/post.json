@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-11-estate",
+  "division": "estate",
+  "publish_at": "2026-12-11T10:45:00-05:00",
+  "keyword": "ESTATE",
+  "title": "What a clean property invoice shows.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Billing & invoicing",
+      "title": "What a clean property invoice shows.",
+      "body": "6 lines that end the back-and-forth. Comment ESTATE for the checklist.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "01 · Where",
+      "title": "The property address.",
+      "body": "Every invoice names the property, even if you only look after one.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "02 · Which job",
+      "title": "A work order number.",
+      "body": "One number that ties the bill to the request, the quote and the property file.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "03 · When",
+      "title": "The date the work was done.",
+      "body": "Not just the invoice date. The day the vendor was on site.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "04 · What",
+      "title": "The work, in plain words.",
+      "body": "Labor and materials on separate lines, so anyone can read it a year from now.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "05 · Proof",
+      "title": "Before and after photos.",
+      "body": "Attach them or link them. A photo answers most billing questions before anyone asks.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "06 · Approval",
+      "title": "The approved quote.",
+      "body": "The total should match what was approved. Anything extra needs its own sign-off.",
+      "you": "Not approved? Ask before you pay.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "table",
+      "label": "The invoice check",
+      "title": "Check before you pay",
+      "rows": [
+        [
+          "Where",
+          "Address, work order, date"
+        ],
+        [
+          "What",
+          "Labor, materials, photos"
+        ],
+        [
+          "OK",
+          "Matches the approved quote"
+        ]
+      ],
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "cta",
+      "label": "Free checklist",
+      "title": "Keep every invoice in the file.",
+      "body": "Comment ESTATE and we'll DM you the checklist we use to set up every property file.",
+      "keyword": "ESTATE",
+      "scene": "arch-studio.webp"
+    }
+  ],
+  "caption": "A clean property invoice answers its own questions. Comment ESTATE and we'll DM you the checklist we use to set up every property file.\n\nWhat every property maintenance invoice should show:\n\n1. Where: the property address\n2. Which job: a work order number\n3. When: the date the work was done\n4. What: labor and materials on separate lines\n5. Proof: before and after photos\n6. Approval: the approved quote, with sign-off for anything extra\n\nCheck these six before you pay, and file the invoice with the job.\n\nSave this for your next vendor bill.\n\n#ForgeGate #propertymanagement #propertymaintenance"
+}
