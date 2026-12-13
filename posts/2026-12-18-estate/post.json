@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-18-estate",
+  "division": "estate",
+  "publish_at": "2026-12-18T10:45:00-05:00",
+  "keyword": "ESTATE",
+  "title": "Leaving a property empty for the holidays?",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Property care",
+      "title": "Leaving a property empty for the holidays?",
+      "body": "6 checks. Comment ESTATE for the checklist.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "01 · Heat",
+      "title": "Keep the heat on.",
+      "body": "Turn it down, not off. Most guidance says 55°F or higher to protect the pipes.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "02 · Water",
+      "title": "Know where the shut-off is.",
+      "body": "Shut off the outdoor taps. For a long absence, ask your plumber about the main.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "03 · Check-ins",
+      "title": "Ask someone to walk through.",
+      "body": "A neighbor or vendor who checks every few days can catch a leak before it spreads.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "04 · Vendors",
+      "title": "One list of on-call vendors.",
+      "body": "Plumber, HVAC, electrician. Names, numbers and holiday hours, shared with whoever checks in.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "point",
+      "label": "05 · Access",
+      "title": "Sort the keys and codes.",
+      "body": "Who can get in, how, and who they call first. Write it down before you go.",
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "point",
+      "label": "06 · Photos",
+      "title": "Walk through with your phone.",
+      "body": "Photos of every room, saved to the property file. If something happens, you'll see what changed.",
+      "you": "Photos first. Then lock up.",
+      "scene": "arch-studio.webp"
+    },
+    {
+      "type": "table",
+      "label": "The lock-up check",
+      "title": "Before you leave",
+      "rows": [
+        [
+          "Heat",
+          "On, turned down"
+        ],
+        [
+          "Water",
+          "Outdoor taps off"
+        ],
+        [
+          "People",
+          "Check-ins, vendor list"
+        ],
+        [
+          "File",
+          "Keys, codes, photos"
+        ]
+      ],
+      "scene": "gateway.webp"
+    },
+    {
+      "type": "cta",
+      "label": "Free checklist",
+      "title": "Keep it all in the property file.",
+      "body": "Comment ESTATE and we'll DM you the checklist we use to set up every property file.",
+      "keyword": "ESTATE",
+      "scene": "arch-studio.webp"
+    }
+  ],
+  "caption": "Leaving a property empty over the holidays? Run these six checks first. Comment ESTATE and we'll DM you the checklist we use to set up every property file.\n\nHoliday property maintenance checklist:\n\n1. Heat: turn it down, not off (most guidance says 55°F or higher)\n2. Water: shut off outdoor taps and know where the main is\n3. Check-ins: someone walks through every few days\n4. Vendors: plumber, HVAC and electrician on one list with holiday hours\n5. Access: keys, codes and who to call first, written down\n6. Photos: every room, saved to the property file\n\nTen minutes before you leave beats a frozen pipe you find in January.\n\nSave this for your holiday lock-up.\n\n#ForgeGate #propertymaintenance #homemaintenance"
+}

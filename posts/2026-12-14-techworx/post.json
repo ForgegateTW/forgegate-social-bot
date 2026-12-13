@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-techworx",
+  "division": "techworx",
+  "publish_at": "2026-12-14T10:45:00-05:00",
+  "keyword": "TECH",
+  "title": "Track one week before you automate.",
+  "slides": [
+    {
+      "type": "cover",
+      "label": "Business automation",
+      "title": "Track one week before you automate.",
+      "body": "A 5-step task log. Comment TECH for the template."
+    },
+    {
+      "type": "point",
+      "label": "01 · Log",
+      "title": "Write down every task.",
+      "body": "For one week, note each repeat task as you do it and roughly how long it took."
+    },
+    {
+      "type": "point",
+      "label": "02 · Count",
+      "title": "Tally what repeats.",
+      "body": "At the end of the week, group the log. The tasks you did again and again rise to the top."
+    },
+    {
+      "type": "point",
+      "label": "03 · Rules",
+      "title": "Circle the tasks with clear rules.",
+      "body": "Same input, same steps, same result. Those are the ones a system can follow."
+    },
+    {
+      "type": "point",
+      "label": "04 · Judgement",
+      "title": "Cross out the judgement calls.",
+      "body": "Pricing, complaints, anything that touches a client's money. Keep those with a person for now."
+    },
+    {
+      "type": "point",
+      "label": "05 · Pick one",
+      "title": "Start with one task.",
+      "body": "The one that repeats most and has the clearest rules. Write it down step by step.",
+      "you": "One task. Done well."
+    },
+    {
+      "type": "table",
+      "label": "Example",
+      "title": "A week's log, sorted",
+      "rows": [
+        [
+          "Bookings",
+          "Automate"
+        ],
+        [
+          "Reminders",
+          "Automate"
+        ],
+        [
+          "Quotes",
+          "Keep with a person"
+        ],
+        [
+          "Complaints",
+          "Keep with a person"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Free template",
+      "title": "Then write the job down.",
+      "body": "Comment TECH and we'll DM you the one-page AI employee template.",
+      "keyword": "TECH"
+    }
+  ],
+  "caption": "Before you automate anything, track one week of work. Comment TECH and we'll DM you the one-page AI employee template.\n\nA 5-step task log for business automation:\n\n1. Log: write down every repeat task for a week\n2. Count: tally what comes up again and again\n3. Rules: circle the tasks with the same steps every time\n4. Judgement: cross out pricing, complaints and anything touching money\n5. Pick one: start with the task that repeats most and has the clearest rules\n\nWe think the best first automation is the boring one you already do every day.\n\nSave this and start your log on Monday.\n\n#ForgeGate #businessautomation"
+}
